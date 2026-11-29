@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "startedAt": "2026-11-29T10:03:24.695Z",
+  "finishedAt": "2026-11-29T10:06:21.679Z",
+  "model": "claude-sonnet-5-5 (discovery), claude-opus-5-5 (verifier)",
+  "searches": 128,
+  "summary": "Facepalm: No facepalm candidates submitted for 2026-11-29. Searches of UPI Odd News, local-news phrasings and political and institutional angles turned up nothing that clears the 5-point bar with two valid sources and no exclusion. The closest lead, Bloomington, Ind.'s ban on superintelligent AI, was too old and lacked in-window accepted coverage. Genius: No genius candidate qualified this run. Search quota ran out early, and the pages I opened did not meet the sourcing and date rules. No facepalm story met the standard; nothing published.",
+  "published": false,
+  "candidates": [
+    {
+      "side": "genius",
+      "headline": "Mass General Brigham patient passes one year with a gene-edited pig kidney, the longest on record",
+      "outcome": "published",
+      "reason": "from the bench (verified 2026-11-24)"
+    },
+    {
+      "side": "facepalm",
+      "headline": "Bloomington, Ind., council bans artificial superintelligence; mayor vetoes",
+      "outcome": "rejected",
+      "reason": "Fits the 'bans something that doesn't exist' pattern, but the vote was about Nov. 4. The accepted outlet (Reason) ran Nov. 10, before the window, and in-window coverage was local or non-accepted. Fox59 would not open. The mayor's veto adds a live policy dispute."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Marblehead, Mass., e-bike crash faked to see if people care (police log)",
+      "outcome": "rejected",
+      "reason": "Only a local police-log item was found, with no accepted second source."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Trespassing turkey booked in jail / turkey flees state police",
+      "outcome": "rejected",
+      "reason": "Animal stories with no baffling human act."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Sugar Land, Texas, 911 call over a sick alligator that was a pool floatie",
+      "outcome": "rejected",
+      "reason": "Reported Nov. 13, before the 14-day window, and mild."
+    },
+    {
+      "side": "facepalm",
+      "headline": "SeaTac man calls and texts 911 over 1,000 times",
+      "outcome": "rejected",
+      "reason": "May reflect a mental-health issue, which is excluded; already set aside earlier."
+    },
+    {
+      "side": "facepalm",
+      "headline": "UPI Odd News items Nov. 24-28 (donkey tail record, Super Mario game sale, pit bull, chess on a mountain)",
+      "outcome": "rejected",
+      "reason": "Cheerful records or animal stories, or not in the US. None is a baffling human act."
+    },
+    {
+      "side": "genius",
+      "headline": "IBM and University of Chicago quantum computer completes verified 15-minute calculation",
+      "outcome": "rejected",
+      "reason": "Too old. The IBM and UChicago announcement was July 30, 2026. The Nov. 23 ScienceDaily page is a repost and the August ScienceDaily page is also a repost."
+    },
+    {
+      "side": "genius",
+      "headline": "Quantinuum Helios sets quantum error-correction record",
+      "outcome": "rejected",
+      "reason": "Quantinuum is not a US-only result, and the paper was posted to arXiv on Oct. 16. Only a Live Science page was opened, which is not on the accepted list."
+    },
+    {
+      "side": "genius",
+      "headline": "Malinin breaks short-program world record (Nov. 27)",
+      "outcome": "rejected",
+      "reason": "The event appears to have been held abroad. Only wire reprints on unlisted sites were seen."
+    },
+    {
+      "side": "genius",
+      "headline": "ScienceDaily items of Nov. 25-28 (Yale C3 protein, pigment-free paint, oral PCSK9 pill, MIT colon cancer pathway)",
+      "outcome": "rejected",
+      "reason": "Reposts with no second accepted source or official page opened. Event dates are unclear. The paint research appears to be Japanese, and the cholesterol pill is an existing drug review."
+    },
+    {
+      "side": "genius",
+      "headline": "Mount Sinai performs New York City's first robotic nipple-sparing mastectomy",
+      "outcome": "rejected",
+      "reason": "Hospital press page only, about 13 days before the scan date, so outside the window. No accepted news page opened."
+    },
+    {
+      "side": "genius",
+      "headline": "Patient marks one year with pig kidney (Inquirer, Nov. 23)",
+      "outcome": "rejected",
+      "reason": "Already on the bench for this side."
+    }
+  ]
+}
