@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-02",
+  "startedAt": "2026-12-02T10:04:36.409Z",
+  "finishedAt": "2026-12-02T10:06:34.620Z",
+  "model": "claude-sonnet-5-5 (discovery), claude-opus-5-5 (verifier)",
+  "searches": 97,
+  "summary": "Facepalm: Searched widely for the 14 days to 2026-12-02. Nothing cleared the rules with two verified sources, so no candidates are proposed. Genius: No genius candidates qualified for 2026-12-02. Early searches returned mostly Wikipedia and ScienceDaily reposts. The search tool then hit a usage limit, so several planned queries never ran, and I could not build a story with a complete, verified pair of sources. No genius or facepalm story met the standard; nothing published.",
+  "published": false,
+  "candidates": [
+    {
+      "side": "facepalm",
+      "headline": "Xerox replaces printer QR labels after lapsed domain redirects to adult site",
+      "outcome": "rejected",
+      "reason": "The labels were on UK printers, so it did not happen in the US. The UPI page also could not be opened."
+    },
+    {
+      "side": "facepalm",
+      "headline": "'Curious' Black Friday burglar caught in Palm Coast, Fla.",
+      "outcome": "rejected",
+      "reason": "A burglary with a victim. Only one accepted source was found."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Pleasanton Frosty the Snowman fine dispute",
+      "outcome": "rejected",
+      "reason": "The story is from 2014 and resurfaced only through an old page. Too old."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Arizona school district nativity ban (Todd Starnes)",
+      "outcome": "rejected",
+      "reason": "Only a partisan site covered it, and it is a values dispute rather than a baffling act."
+    },
+    {
+      "side": "genius",
+      "headline": "Anthropic says unreleased Claude models found a theoretical way to crack lattice-based encryption (AP via CBS, NPR, Nov. 30)",
+      "outcome": "rejected",
+      "reason": "The announcement came from the company itself, and the CBS/AP page says it has no practical real-world consequences. It is a theoretical, corporate claim, and I did not verify it independently."
+    },
+    {
+      "side": "genius",
+      "headline": "Kate Douglass, Gretchen Walsh and others set short-course world records on opening day of worlds (Dec. 1)",
+      "outcome": "rejected",
+      "reason": "The meet is being held in Beijing, so it did not happen in the US. I also only found it on NBC Sports, SwimSwam and CBC pages, which are not on the accepted list."
+    },
+    {
+      "side": "genius",
+      "headline": "Boston University CTE blood test study (CBS Mornings segment, Nov. 30)",
+      "outcome": "rejected",
+      "reason": "The study was reported on Nov. 19, so it falls outside the 7-day window. The Nov. 30 CBS page is a short video segment."
+    },
+    {
+      "side": "genius",
+      "headline": "Summit Therapeutics lung cancer drug result (STAT, Nov. 30)",
+      "outcome": "rejected",
+      "reason": "The result was announced by the company, I found only one accepted source, and it was not verified further."
+    },
+    {
+      "side": "genius",
+      "headline": "Phys.org December items (quantum light technique, label-free microscopy, fluorinated semiconductor)",
+      "outcome": "rejected",
+      "reason": "These are incremental results with no second accepted source, and I could not open the pages to confirm where the work was done."
+    }
+  ]
+}
