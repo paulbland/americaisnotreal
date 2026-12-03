@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "startedAt": "2026-12-03T10:04:47.295Z",
+  "finishedAt": "2026-12-03T10:08:12.530Z",
+  "model": "claude-sonnet-5-5 (discovery), claude-opus-5-5 (verifier)",
+  "searches": 116,
+  "summary": "Facepalm: Search results skewed old, and I found few in-window oddities. I submit one borderline candidate: a North Carolina inmate who escaped through a ceiling and then stripped naked, with WYFF and FOX Carolina as sources. It scores about 5 and carries risk, because the man is an escapee still at large and the nudity could point to a health issue. Genius: No genius candidate cleared the rules for 2026-12-03. The search tool hit its limit partway through. The leads I found were reposts of older research, not US work, or had no accepted second source. No genius or facepalm story met the standard; nothing published.",
+  "published": false,
+  "candidates": [
+    {
+      "side": "facepalm",
+      "headline": "Inmate climbs through jail ceiling, exits the building and removes all his clothes in Marshall, N.C.",
+      "outcome": "rejected",
+      "reason": "Mental-health exclusion: the sources say Stines 'caused a disturbance', was moved to a separate section, broke into the ceiling, escaped and then took off all his clothes outdoors in December. A fair reader could easily take that as a possible mental-health crisis or drug intoxication. The rules say to reject if this is even arguable.; Not a self-only act: an escaped inmate is at large, several agencies are searching for him, and deputies tell the public not to approach him. That is a possible risk to other people, not a crime whose only victim is the man himself.; The story is still developing (he had not been caught when the articles were published), so the outcome and context may change after publication."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Coconut Creek, Fla., man arrested after out-of-state 911 caller saw photos of a woman's injuries",
+      "outcome": "rejected",
+      "reason": "A crime with a victim."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Billings, Mont., 'Hope' mural painted over by a city supervisor",
+      "outcome": "rejected",
+      "reason": "A mild blunder, and no accepted second source was opened."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Providence and Conroe Flock camera ban votes",
+      "outcome": "rejected",
+      "reason": "A policy dispute, not an absurd act."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Phoenix-area woman dragged from home after flashing headlights",
+      "outcome": "rejected",
+      "reason": "Police-conduct story with the woman on the receiving end; not eligible."
+    },
+    {
+      "side": "genius",
+      "headline": "Johns Hopkins performs its first triple-organ transplant",
+      "outcome": "rejected",
+      "reason": "Only the hospital's own page turned up in search, and it could not be opened. No accepted news page was found. It is also an institutional first rather than a field-wide one."
+    },
+    {
+      "side": "genius",
+      "headline": "Yale brain-computer interface lets users play video games after under an hour of training",
+      "outcome": "rejected",
+      "reason": "The Yale work was first published in June 2026 (Yale news, June 9). The Dec. 2 ScienceDaily page is a repost, so it falls outside the window."
+    },
+    {
+      "side": "genius",
+      "headline": "Princeton builds 3D computer from living brain cells",
+      "outcome": "rejected",
+      "reason": "Princeton announced it in April 2026. The Nov. 30 ScienceDaily page is a repost, so it falls outside the window."
+    },
+    {
+      "side": "genius",
+      "headline": "Oxford material that breaks a solar-energy rule (Nature, Dec. 2)",
+      "outcome": "rejected",
+      "reason": "The work is Oxford with Wuhan University, so it is not a US achievement."
+    },
+    {
+      "side": "genius",
+      "headline": "Fort Lauderdale teen wins $25,000 Thermo Fisher Junior Innovators Challenge award for an airborne DNA sampler",
+      "outcome": "rejected",
+      "reason": "The award was announced in late October, outside the window. The only Dec. 2 coverage found was Wisevoter, which is not an accepted source."
+    },
+    {
+      "side": "genius",
+      "headline": "Short-course swimming world records by Americans at worlds (Dec. 1-2)",
+      "outcome": "rejected",
+      "reason": "The meet is in Beijing, not the US."
+    },
+    {
+      "side": "genius",
+      "headline": "Other ScienceDaily and Phys.org items of Dec. 1-3 (Harvard UV chip, Mount Sinai nerve regeneration, Yale calorie-restriction protein, others)",
+      "outcome": "rejected",
+      "reason": "These are reposts or incremental, mostly mouse, results. No second accepted source or official page was opened. The search tool limit was reached before I could verify any of them."
+    }
+  ]
+}
