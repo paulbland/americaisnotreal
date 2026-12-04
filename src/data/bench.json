@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "story": {
+      "slug": "princeton-penn-team-explains-strong-but-breakable-bird-eggshell",
+      "side": "genius",
+      "headline": "Princeton and Penn study in Nature shows how eggshells withstand a sitting bird but let chicks break out",
+      "summary": "A team co-led by Princeton's Mary Caswell Stoddard and Penn's Ling Li published a Nature study on Dec. 2 on how bird eggshells resist the weight of an incubating parent yet let a chick peck its way out. Studying emu eggs, they found that the thin inner membrane and tiny mammillary cones are critical: the membrane keeps a cracked shell intact but tears easily when punctured, and gaps between the cones help cracks spread during hatching. The team also examined the shells of more than 60 bird species.",
+      "quote": {
+        "text": "A team of researchers co-led by Princeton evolutionary biologist Mary Caswell “Cassie” Stoddard has looked closely at birds’ eggs and found that nature has produced a miracle of engineering that is both durable and fragile.",
+        "sourceUrl": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg"
+      },
+      "state": "NJ",
+      "city": "Princeton",
+      "category": "science",
+      "subject": "official-or-institution",
+      "party": null,
+      "eventDate": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg",
+          "publisher": "Princeton University",
+          "title": "Princeton research reveals the marvels of the 'strong-but-breakable' bird's egg",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://phys.org/news/2026-12-code-eggshells-breakability.html",
+          "publisher": "Phys.org",
+          "title": "Cracking the code: How eggshells balance protection and breakability",
+          "date": "2026-12-02"
+        }
+      ],
+      "score": 5
+    },
+    "verifiedOn": "2026-12-04"
+  }
+]
