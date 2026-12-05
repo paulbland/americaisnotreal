@@ -32,5 +32,39 @@
       "score": 5
     },
     "verifiedOn": "2026-12-04"
+  },
+  {
+    "story": {
+      "slug": "emory-healthcare-first-transplant-center-1000-transplants-in-a-year",
+      "side": "genius",
+      "headline": "Emory Healthcare says it is the first U.S. transplant center to complete 1,000 organ transplants in one year",
+      "summary": "Emory Healthcare in Atlanta announced Dec. 1 that its transplant program has completed 1,000 organ transplants in a single calendar year, which it says is a first for a U.S. transplant center. The 1,000th recipient was a 31-year-old man who received a kidney, and the milestone comes as the program marks its 60th anniversary.",
+      "quote": {
+        "text": "Emory Healthcare has become the first transplant center in the nation to complete 1,000 organ transplants within a single calendar year",
+        "sourceUrl": "https://www.11alive.com/article/news/health/emory-healthcare-makes-history-performs-1000-organ-transplants-in-single-year/85-1a8052f9-ee88-4600-9979-1fca68878ce4"
+      },
+      "state": "GA",
+      "city": "Atlanta",
+      "category": "medicine",
+      "subject": "official-or-institution",
+      "party": null,
+      "eventDate": "2026-12-01",
+      "sources": [
+        {
+          "url": "https://www.11alive.com/article/news/health/emory-healthcare-makes-history-performs-1000-organ-transplants-in-single-year/85-1a8052f9-ee88-4600-9979-1fca68878ce4",
+          "publisher": "11Alive",
+          "title": "Emory Healthcare makes history by performing 1,000 organ transplants in a single year",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://news.emory.edu/stories/2026/12/emory-healthcare-1000-organ-transplants-single-year",
+          "publisher": "Emory University",
+          "title": "Emory Healthcare makes U.S. history with 1,000 organ transplants in a single year — a first in the nation",
+          "date": "2026-12-03"
+        }
+      ],
+      "score": 5
+    },
+    "verifiedOn": "2026-12-05"
   }
 ]

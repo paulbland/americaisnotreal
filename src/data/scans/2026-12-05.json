@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-05",
+  "startedAt": "2026-12-05T10:03:38.672Z",
+  "finishedAt": "2026-12-05T10:05:53.435Z",
+  "model": "claude-sonnet-5-5 (discovery), claude-opus-5-5 (verifier)",
+  "searches": 74,
+  "summary": "Facepalm: Searched UPI Odd News, local-TV phrasings, HOA, council, 911 and stuck-suspect leads. Nothing in the window met the score, sourcing and exclusion rules, so no candidates are proposed. Genius: One genius candidate: Emory's 1,000 transplants in a year, paired from 11Alive and Emory's own page. I used only the search-result text for those quotes, because both pages failed to open on fetch. Other leads were foreign-led, held abroad, or lacked a second accepted source. No facepalm story met the standard; nothing published. The verified genius story is on the bench for a later day.",
+  "published": false,
+  "candidates": [
+    {
+      "side": "genius",
+      "headline": "Emory Healthcare becomes first U.S. transplant center to complete 1,000 organ transplants in one calendar year",
+      "outcome": "benched",
+      "reason": "passed every check; kept for a later day because the other side had no story"
+    },
+    {
+      "side": "facepalm",
+      "headline": "Wanted Florida man taunts Polk County sheriff online and is arrested",
+      "outcome": "rejected",
+      "reason": "Fox 13 page is dated June 2025, so far too old."
+    },
+    {
+      "side": "facepalm",
+      "headline": "St. Louis man charged after 29 calls to 911 over a fast-food refund",
+      "outcome": "rejected",
+      "reason": "Calls were in February, so too old, and the page would not open."
+    },
+    {
+      "side": "facepalm",
+      "headline": "Suspects stuck in chimneys while hiding from police",
+      "outcome": "rejected",
+      "reason": "Items dated May 2026 or earlier, and the burglary cases have victims."
+    },
+    {
+      "side": "facepalm",
+      "headline": "North Carolina homeowner sues HOA over 100,000-light Christmas display",
+      "outcome": "rejected",
+      "reason": "Only Fox News, Newser and aggregator copies found, with no second accepted source, and it reads as a dispute over views, not a baffling act."
+    },
+    {
+      "side": "facepalm",
+      "headline": "UPI Odd News Dec. 1-4 items (goat, zebra, chicken, cat in Amazon box)",
+      "outcome": "rejected",
+      "reason": "Animal stories or records, with no baffling human act."
+    },
+    {
+      "side": "genius",
+      "headline": "AI points researchers to novel coronaviruses in museum's frozen bats",
+      "outcome": "rejected",
+      "reason": "Cambridge-led study; US museum only supplied samples. Pages weren't fetchable and no accepted news page was opened."
+    },
+    {
+      "side": "genius",
+      "headline": "Short-course swimming world records at worlds",
+      "outcome": "rejected",
+      "reason": "Meet is in Beijing, not the US."
+    }
+  ]
+}
